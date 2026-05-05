@@ -1,13 +1,12 @@
 # 👋 Hi, I'm Nasser
 
-### 🚀 AI & Automation Systems Builder
-# 👋 Hi, I'm Nasser
-
 ![AI](https://img.shields.io/badge/AI-Expert-blue)
 ![Automation](https://img.shields.io/badge/Automation-Builder-green)
-![Systems](https://img.shields.io/badge/Systems-Developer-orange)
+![APIs](https://img.shields.io/badge/APIs-Integration-orange)
+![Systems](https://img.shields.io/badge/Systems-Developer-purple)
 
 ### 🚀 AI & Automation Systems Builder
+
 ---
 
 ## 🧠 About Me
@@ -33,17 +32,17 @@ I design and build AI-powered systems, automation workflows, and scalable digita
 
 ---
 
-## 🧰 Tech Stack
-
-AI | Automation | APIs | Systems
-
----
-
 ## 🚀 Featured Projects
 
 - 🔧 AI Automation Workflows (in progress)  
 - 📩 Email to Task System (coming soon)  
 - 📊 AI Reporting System (coming soon)  
+
+---
+
+## 🧰 Tech Stack
+
+AI | Automation | APIs | Systems
 
 ---
 
