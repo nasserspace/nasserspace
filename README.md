@@ -1,7 +1,13 @@
 # 👋 Hi, I'm Nasser
 
 ### 🚀 AI & Automation Systems Builder
+# 👋 Hi, I'm Nasser
 
+![AI](https://img.shields.io/badge/AI-Expert-blue)
+![Automation](https://img.shields.io/badge/Automation-Builder-green)
+![Systems](https://img.shields.io/badge/Systems-Developer-orange)
+
+### 🚀 AI & Automation Systems Builder
 ---
 
 ## 🧠 About Me
