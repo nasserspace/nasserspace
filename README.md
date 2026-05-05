@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Nasser
 
-<!--
-**nasserspace/nasserspace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI & Automation Systems Builder
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+I build smart systems, automation workflows, and digital tools.
+
+---
+
+## ⚙️ What I Do
+
+- AI-powered systems  
+- Automation workflows  
+- Digital tools  
+- Business automation  
+
+---
+
+## 🚀 Current Focus
+
+- AI automation systems  
+- Workflow-based solutions  
+- Digital products  
+
+---
+
+## ⚡ Tech
+
+AI | Automation | APIs | Systems
+
+---
+
+## 🎯 Goal
+
+Build smart systems that save time and increase productivity.
